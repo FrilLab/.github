@@ -7,3 +7,23 @@
 
 > FrilLab is a Free & Frictionless Lab for software creation.  
 > Build. Experiment. Evolve.
+
+## FrilLab ecosystem
+
+- [FrilAssets](https://github.com/FrilLab/frilassets) — reusable digital assets.
+- [FrilCraft](https://github.com/FrilLab/frilcraft) — reusable components and interactions.
+- [FrilAdd](https://github.com/FrilLab/friladd) — source and asset distribution CLI.
+- [FrilRegistry](https://github.com/FrilLab/frilregistry) — provider discovery and authoring documentation.
+- [FrilRemotion](https://github.com/FrilLab/frilremotion) — video production and consumer integration.
+
+Resources flow from Assets through Craft to downstream applications using FrilAdd. FrilRegistry records reviewed provider revisions.
+
+## Community and engineering
+
+- [Contributing](https://github.com/FrilLab/.github/blob/main/CONTRIBUTING.md)
+- [Security reporting](https://github.com/FrilLab/.github/blob/main/SECURITY.md)
+- [Code of Conduct](https://github.com/FrilLab/.github/blob/main/CODE_OF_CONDUCT.md)
+- [Support](https://github.com/FrilLab/.github/blob/main/SUPPORT.md)
+- [Engineering Standard](https://github.com/FrilLab/Engineering-Standard)
+
+Project-specific policies and licenses take precedence over shared defaults.
