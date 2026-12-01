@@ -25,5 +25,6 @@ Resources flow from Assets through Craft to downstream applications using FrilAd
 - [Code of Conduct](https://github.com/FrilLab/.github/blob/main/CODE_OF_CONDUCT.md)
 - [Support](https://github.com/FrilLab/.github/blob/main/SUPPORT.md)
 - [Engineering Standard](https://github.com/FrilLab/Engineering-Standard)
+- [Design Principles](https://github.com/FrilLab/.github/blob/main/DESIGN.md)
 
 Project-specific policies and licenses take precedence over shared defaults.
