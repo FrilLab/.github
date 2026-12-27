@@ -8,6 +8,8 @@
 > FrilLab is a Free & Frictionless Lab for software creation.  
 > Build. Experiment. Evolve.
 
+🌐 **Official website:** [frillab.com](https://frillab.com) — explore our projects and the latest news.
+
 ## FrilLab ecosystem
 
 - [FrilAssets](https://github.com/FrilLab/frilassets) — reusable digital assets.
